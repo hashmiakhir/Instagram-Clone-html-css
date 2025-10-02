@@ -1,0 +1,100 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+}
+
+.insta-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #dbdbdb;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo img {
+  height: 30px;
+  border-radius: 5px;
+}
+
+.search-bar input {
+  padding: 7px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #efefef;
+}
+
+.nav-icons i {
+  font-size: 20px;
+  margin-left: 18px;
+  cursor: pointer;
+}
+
+.feed-section {
+  max-width: 90%;
+  height: auto;
+  margin: 10px auto;
+}
+
+.post {
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  margin-bottom: 20px;
+  border-radius: 6px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+}
+
+.profile-pic {
+  width: 5%;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.post-image {
+  width: 100%;
+  display: block;
+}
+
+.post-actions {
+  padding: 10px;
+  font-size: 20px;
+}
+
+.post-actions i {
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+.post-caption {
+  padding: 0 10px 10px;
+  font-size: 14px;
+}
+
+        
+
+.insta-footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #fff;
+  border-top: 1px solid #dbdbdb;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  font-size: 22px;
+}
